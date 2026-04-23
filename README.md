@@ -1,2 +1,6 @@
 # minho-stan
-https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXh2NWtvdHVzOW1oemR5anRqcWt6c2kyZ3ljcHFoMHAxMjVtamVrOCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/mpPKkOdET2v4lqqnvf/giphy.gif
+
+
+<img width="736" height="414" alt="#STRAYKIDS" src="https://github.com/user-attachments/assets/0cc9b357-0cec-4a55-a2de-235e96254eb3" />
+
+
